@@ -326,7 +326,9 @@ $$ \bigtriangleup{Gini(A)} = \text{Gini(D)} - \text{Gini}_A(D) $$
 
 
 ### K-Nearest Neighborn Classifier (KNN)
-TODO
+KNN classifier é um modelo de classificação em machine learning baseado nas distâncias entre a nova amostra, que ainda não tem uma classe, e as mais próximos a ela, aquela classe que tiver a maior proximidade métrica dessa nova amostra será a classe escolhida para ele. 
+
+ valor K em K- NN define a quantidade de vizinhos que serão analisados para conferir a classe das novas amostras inseridas, em dados com muito ruído ou discrepâncias usar uma maior quantidade de "vizinhos" pode fazer as predições mais estáveis, porém com um numero de vizinhos muito alto o modelo se tornará muito simples e pode desconsiderar atributos importantes, o que é chamado de underfitting.
 
 ## Modelos de Regressão
 De forma geral, modelos de regressão retornam valores numéricos reais e trabalham em sua maioria com todas as fazes de pré processamentos. 
@@ -355,8 +357,14 @@ Por outro lado, a descida de gradiente estocástica realiza atualizações de pa
 
 ## Ensambles
 
+Ensembles são a mistura de vários outros pequenos modelos de aprendizado de máquina com o objetivo de trazer modelos mais precisos e eficientes. 
+
+Essa maneira de aprendizado é dividido em alguns tipos, sendo eles: Bagging (Bootstrap Aggregating), Boosting e Stacking. 
+
 ### AutoGluon
-TODO
+O AutoGluon é uma ferramenta (Framework) de Auto Machine Learning que reconhece automaticamente o tipo de dados em cada coluna para um pré-processamento de dados, incluindo tratamento especial de campos de texto, executando métodos avançados de processamento de dados, aprendizado profundo e conjunto de modelos em várias camadas.
+
+Os dados de modelos que foram testados são armazenados em disco, o que significa que você pode cancelar a atividade e voltar do mesmo ponto, ou um próximo, a qualquer momento invocando o ```fit()```com ```continue training=True``` para acelerar o treinamento.
 
 ## Redes Neurais
 Redes Neurais ou Redes Neurais Artificiais é um tipo de modelo que tenta simular o funcionamento de neurônios biológicos. Na qual, funciona com base em um grafo onde os nós são os neurônios. Cada neurônio faz o papel de uma combinacão linear:
@@ -444,3 +452,15 @@ SCIKIT-LEARN. 1.6. Nearest Neighbors — scikit-learn 1.7.2 documentation. Dispo
 ‌GEEKSFORGEEKS. Understanding Python Pickling with example. Disponível em: <https://www.geeksforgeeks.org/understanding-python-pickling-example/>.
 
 ‌DATACAMP. Random Forest Classification with Scikit-Learn. Disponível em: <https://www.datacamp.com/tutorial/random-forests-classifier-python>.
+
+ERICKSON, Nick et al. AutoGluon-Tabular: Robust and Accurate AutoML for Structured Data. Disponível em: <https://arxiv.org/pdf/2003.06505>
+
+AMAZON WEB SERVICES. Como funciona o AutoGluon-Tabular. Disponível em: <https://docs.aws.amazon.com/pt_br/sagemaker/latest/dg/autogluon-tabular-HowItWorks.html>
+
+GEEKSFORGEEKS. A Comprehensive Guide to Ensemble Learning. Disponível em: <https://www.geeksforgeeks.org/machine-learning/a-comprehensive-guide-to-ensemble-learning/>
+
+DATACAMP. Classificação de K-Nearest Neighbors (KNN) com o scikit-learn  Disponível em: <https://www.datacamp.com/pt/tutorial/k-nearest-neighbor-classification-scikit-learn>
+
+GEEKSFORGEEKS. Naive Bayes Classifiers. Disponível em: <https://www.geeksforgeeks.org/machine-learning/naive-bayes-classifiers/>
+
+IBM. O que são classificadores Naïve Bayes?. Disponível em: <https://www.ibm.com/br-pt/think/topics/naive-bayes>
